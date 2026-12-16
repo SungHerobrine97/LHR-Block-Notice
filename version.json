@@ -1,0 +1,6 @@
+{
+  "version": "26.12.1000.1",
+  "updated": "2026-12-16",
+  "notes": "测试版：公告服务器接入 GitHub，新增版本检测机制（启动自动检查 + 帮助菜单「检查更新」）。",
+  "url": "https://github.com/SungHerobrine97/LHR-Block-Notice/releases"
+}
