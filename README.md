@@ -3,12 +3,17 @@
 虚质方块二创编辑器（Godot 复刻版）的**公告服务器数据源**与**版本检测数据源**。
 
 应用不再把公告和版本写死在程序里，而是从这个仓库读取：
-服务器端的文件一改，所有客户端下次联网即可拿到新内容。
+仓库里的文件一改，所有客户端下次联网即可拿到新内容。
 
-| 文件 | 用途 | 读取地址 |
-| --- | --- | --- |
-| `announcement.json` | 应用公告（标题 + 正文） | `https://raw.githubusercontent.com/SungHerobrine97/LHR-Block-Notice/main/announcement.json` |
-| `version.json` | 版本检测（最新版本号 + 更新说明） | `https://raw.githubusercontent.com/SungHerobrine97/LHR-Block-Notice/main/version.json` |
+## 读取地址
+
+| 文件 | 用途 | 主地址（GitHub Pages，国内可达） | 镜像（GitHub Raw） |
+| --- | --- | --- | --- |
+| `announcement.json` | 应用公告（标题 + 正文） | `https://sungherobrine97.github.io/LHR-Block-Notice/announcement.json` | `https://raw.githubusercontent.com/SungHerobrine97/LHR-Block-Notice/main/announcement.json` |
+| `version.json` | 版本检测（最新版本号 + 更新说明） | `https://sungherobrine97.github.io/LHR-Block-Notice/version.json` | `https://raw.githubusercontent.com/SungHerobrine97/LHR-Block-Notice/main/version.json` |
+
+应用按「主地址 → 镜像」的顺序尝试，任意一个成功即可；主地址不可达时自动回落到镜像，
+再不行就用本地缓存 / 应用内嵌兜底（断网也能看到公告）。
 
 ## announcement.json 格式
 
@@ -62,6 +67,8 @@
    git commit -am "更新公告"
    git push
    ```
+
+   推送后 GitHub Pages 会在一两分钟内重新发布，客户端下次拉取即可生效。
 
 版本号改动建议同时更新应用端的 `scripts/version_checker.gd`（`CURRENT_VERSION`），
 否则客户端会一直提示「发现新版本」。
