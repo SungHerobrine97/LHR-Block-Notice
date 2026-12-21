@@ -24,13 +24,12 @@ body:
   id: bug_content
   attributes:
     label: 内容详细信息
-    description: "描述一下你的问题，包括如何发生的，以及如何复现。"
+    description: 描述一下你的问题，包括如何发生的，以及如何复现。
     value: |
       描述一下你的问题，包括如何发生的，以及如何复现。
     render: plaintext
   validations:
     required: true
-body:
 - type: dropdown
   id: device_type
   attributes:
@@ -51,11 +50,12 @@ body:
     description: 如果你有相关的录屏，请上传到你所用的网盘（123云盘除外），如果有提取码也请一并提供。
   validations:
     required: false
-- type: upload
+- type: textarea
   id: screenshots
   attributes:
     label: 上传日志或DMP文件
-    description: 如果你无法上传DMP文件但是你有相关问题的录屏，请在这里提交。（禁止AI水印，禁止豆包编辑）
+    description: 请在此处拖放或粘贴日志、DMP文件或相关截图。（禁止AI水印，禁止豆包编辑）
+    placeholder: 拖放或粘贴文件到此处
   validations:
     required: true
 - type: checkboxes
