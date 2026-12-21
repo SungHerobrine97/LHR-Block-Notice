@@ -18,7 +18,7 @@ body:
   attributes:
     label: 错误表述
     description: 输入标题
-  vaildations:
+  validations:
     required: true
 - type: textarea
   id: bug_content
@@ -49,7 +49,7 @@ body:
   attributes:
     label: 输入视频链接
     description: 如果你有相关的录屏，请上传到你所用的网盘（123云盘除外），如果有提取码也请一并提供。
-  vaildations:
+  validations:
     required: false
 - type: upload
   id: screenshots
