@@ -1,10 +1,10 @@
-name: bug
+name: 提交漏洞/错误
 description: 提交错误/bug
 title: "[Bug] "
 labels: []
 assignees:
   - SungHerobrine97
-type: new_feature
+type: bug
 body:
 - type: markdown
   attributes:
