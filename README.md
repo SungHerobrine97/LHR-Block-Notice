@@ -76,3 +76,7 @@
 
 版本号改动建议同时更新应用端的 `scripts/version_checker.gd`（`CURRENT_VERSION`），
 否则客户端会一直提示「发现新版本」。
+
+# 建议阅读
+
+- [停止发布音MAD制作Skill，以及创作者为什么是创作者](https://www.bilibili.com/opus/1282790445088243752) 如果你选择逆向这个应用并创作有关音乐类的剧情演出建议阅读
